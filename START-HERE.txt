@@ -1,0 +1,13 @@
+Campus Bites | Vercel classroom deployment
+
+1. Create a free Supabase project. Open SQL Editor > New query. Paste setup.sql and click Run.
+2. In Supabase, copy your Project URL and a server-side secret key (sb_secret_...). Keep the key private.
+3. In a personal private GitHub repository, put the contents of this folder at the repository root. GitHub Desktop can commit and push all the images in one go. Exclude .env files.
+4. On Vercel Hobby, choose Add New > Project, import that repository, and choose Other for Framework Preset. The included vercel.json sets the build command and output directory.
+5. Under Environment Variables for Production add SUPABASE_URL, SUPABASE_SECRET_KEY and DEMO_PASSWORD. Choose a new classroom password and give it to your group privately.
+6. Deploy. Sign in as student in one tab and pizza in another. Place a pickup order, advance its status and check both tabs. Test images, a sold-out toggle, contact info, totals and shop notifications. Keep the shopkeeper dashboard open for alerts.
+7. If you change variables after deploying, redeploy for them to take effect.
+
+Account names: student, pizza, nescafe, b1, amul.
+Data: A new database starts with the menu and no orders. To carry over actual existing data, copy the campus_state row (id,version,payload) from the current database before switching. Sign in again on the new domain. Do not upload order exports to GitHub.
+Access: The Vercel URL serves the login page publicly. It does not inherit the private ChatGPT Site access gate. Use fictional classroom data with the shared demo accounts.

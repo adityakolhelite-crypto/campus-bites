@@ -1,0 +1,1727 @@
+[
+  {
+    "name": "The Snack Counter",
+    "description": "Sandwiches, rolls & quick bites",
+    "items": [
+      [
+        "Grilled Veg Sandwich",
+        "Sandwiches",
+        70
+      ],
+      [
+        "Paneer Tikka Sandwich",
+        "Sandwiches",
+        95
+      ],
+      [
+        "Masala Cheese Toast",
+        "Sandwiches",
+        80
+      ],
+      [
+        "Paneer Kathi Roll",
+        "Rolls",
+        100
+      ],
+      [
+        "Egg Roll",
+        "Rolls",
+        85
+      ],
+      [
+        "Classic Fries",
+        "Sides",
+        65
+      ],
+      [
+        "Peri Peri Fries",
+        "Sides",
+        80
+      ],
+      [
+        "Cold Coffee",
+        "Drinks",
+        90
+      ]
+    ],
+    "archived": true
+  },
+  {
+    "name": "The Noodle Box",
+    "description": "Noodles, rice & momos",
+    "items": [
+      [
+        "Veg Hakka Noodles",
+        "Noodles",
+        100
+      ],
+      [
+        "Schezwan Noodles",
+        "Noodles",
+        115
+      ],
+      [
+        "Egg Noodles",
+        "Noodles",
+        120
+      ],
+      [
+        "Veg Fried Rice",
+        "Rice",
+        105
+      ],
+      [
+        "Paneer Fried Rice",
+        "Rice",
+        130
+      ],
+      [
+        "Steamed Veg Momos",
+        "Sides",
+        80
+      ],
+      [
+        "Fried Veg Momos",
+        "Sides",
+        95
+      ],
+      [
+        "Lemon Iced Tea",
+        "Drinks",
+        55
+      ]
+    ],
+    "archived": true
+  },
+  {
+    "name": "Amul",
+    "key": "amul",
+    "description": "Ice cream, shakes & dairy favourites",
+    "comingSoon": false,
+    "items": [
+      [
+        "Vanilla Scoop",
+        "Ice cream",
+        45,
+        "food-vanilla-scoop"
+      ],
+      [
+        "Chocolate Sundae",
+        "Ice cream",
+        80,
+        "food-chocolate-sundae"
+      ],
+      [
+        "Mango Shake",
+        "Shakes",
+        75,
+        "food-mango-shake"
+      ],
+      [
+        "Rose Milk",
+        "Drinks",
+        50,
+        "food-rose-milk"
+      ]
+    ],
+    "packagingFee": 5
+  },
+  {
+    "name": "Nescafé",
+    "key": "nescafe",
+    "description": "Coffee, coolers, sandwiches, Maggi & more",
+    "comingSoon": false,
+    "items": [
+      [
+        "Lemon Ice Tea",
+        "Nestea Ice Tea Coolers",
+        70,
+        "nes-item-lemon-ice-tea"
+      ],
+      [
+        "Ice Tea – Honey",
+        "Nestea Ice Tea Coolers",
+        75,
+        "nes-item-ice-tea-honey"
+      ],
+      [
+        "Special Masala Ice Tea",
+        "Nestea Ice Tea Coolers",
+        75,
+        "nes-item-special-masala-ice-tea"
+      ],
+      [
+        "Nestea Ice Tea Coolers",
+        "Nestea Ice Tea Coolers",
+        75,
+        "nes-item-nestea-ice-tea-coolers"
+      ],
+      [
+        "Mojito Ice Tea",
+        "Nestea Ice Tea Coolers",
+        85,
+        "nes-item-mojito-ice-tea"
+      ],
+      [
+        "Watermelon Ice Tea",
+        "Nestea Ice Tea Coolers",
+        85,
+        "nes-item-watermelon-ice-tea"
+      ],
+      [
+        "Peach Ice Tea",
+        "Nestea Ice Tea Coolers",
+        85,
+        "nes-item-peach-ice-tea"
+      ],
+      [
+        "Hot Coffee",
+        "Signature Coffee & Tea",
+        35,
+        "nes-item-hot-coffee"
+      ],
+      [
+        "Black Coffee",
+        "Signature Coffee & Tea",
+        35,
+        "nes-item-black-coffee"
+      ],
+      [
+        "Hot Milk",
+        "Signature Coffee & Tea",
+        25,
+        "nes-milk"
+      ],
+      [
+        "Cardamom Tea",
+        "Signature Coffee & Tea",
+        25,
+        "nes-item-cardamom-tea"
+      ],
+      [
+        "Hot Lemon Tea",
+        "Signature Coffee & Tea",
+        25,
+        "nes-item-hot-lemon-tea"
+      ],
+      [
+        "Cold Coffee",
+        "Blended Cold Beverages",
+        70,
+        "nes-item-cold-coffee"
+      ],
+      [
+        "Mocha (Coffee + Chocolate)",
+        "Blended Cold Beverages",
+        70,
+        "nes-item-mocha-coffee-chocolate"
+      ],
+      [
+        "Cold Chocolate",
+        "Blended Cold Beverages",
+        70,
+        "food-chocolate-shake"
+      ],
+      [
+        "Irish Frappe",
+        "Blended Cold Beverages",
+        80,
+        "nes-item-irish-frappe"
+      ],
+      [
+        "Caramel Frappe",
+        "Blended Cold Beverages",
+        80,
+        "nes-item-caramel-frappe"
+      ],
+      [
+        "Hazelnut Frappe",
+        "Blended Cold Beverages",
+        80,
+        "nes-item-hazelnut-frappe"
+      ],
+      [
+        "Vanilla Frappe",
+        "Blended Cold Beverages",
+        80,
+        "nes-item-vanilla-frappe"
+      ],
+      [
+        "Oreo Frappe",
+        "Blended Cold Beverages",
+        95,
+        "nes-item-oreo-frappe"
+      ],
+      [
+        "Kit Kat Frappe",
+        "Blended Cold Beverages",
+        95,
+        "nes-item-kit-kat-frappe"
+      ],
+      [
+        "Murch Nut Frappe",
+        "Blended Cold Beverages",
+        95,
+        "nes-item-murch-nut-frappe"
+      ],
+      [
+        "Cold Coffee – Honey",
+        "Blended Cold Beverages",
+        95,
+        "nes-item-cold-coffee-honey"
+      ],
+      [
+        "Cold Coffee (No Sugar)",
+        "Blended Cold Beverages",
+        110,
+        "nes-item-cold-coffee-no-sugar"
+      ],
+      [
+        "Ice Americano (No Milk, Sugar)",
+        "Blended Cold Beverages",
+        90,
+        "nes-item-ice-americano-no-milk-sugar"
+      ],
+      [
+        "Chilled Espresso (No Milk, Sugar)",
+        "Blended Cold Beverages",
+        75,
+        "nes-item-chilled-espresso-no-milk-sugar"
+      ],
+      [
+        "Kit Kat Shake",
+        "Blended Cold Beverages",
+        110,
+        "nes-item-kit-kat-shake"
+      ],
+      [
+        "Murch Nut Shake",
+        "Blended Cold Beverages",
+        110,
+        "nes-item-murch-nut-shake"
+      ],
+      [
+        "Oreo Shake",
+        "Blended Cold Beverages",
+        110,
+        "nes-item-oreo-shake"
+      ],
+      [
+        "Mango Shake",
+        "Blended Cold Beverages",
+        110,
+        "food-mango-shake"
+      ],
+      [
+        "Strawberry Shake",
+        "Blended Cold Beverages",
+        110,
+        "food-strawberry-shake"
+      ],
+      [
+        "Biscoff Thick Shake",
+        "Blended Cold Beverages",
+        125,
+        "nes-item-biscoff-thick-shake"
+      ],
+      [
+        "Café Mocha",
+        "Exotic Brewed",
+        35,
+        "nes-item-cafe-mocha"
+      ],
+      [
+        "Café Latte",
+        "Exotic Brewed",
+        35,
+        "nes-item-cafe-latte"
+      ],
+      [
+        "Hot Chocolate",
+        "Exotic Brewed",
+        35,
+        "food-hot-chocolate"
+      ],
+      [
+        "Espresso",
+        "Exotic Brewed",
+        35,
+        "nes-item-espresso"
+      ],
+      [
+        "Americano",
+        "Exotic Brewed",
+        50,
+        "nes-item-americano"
+      ],
+      [
+        "Cappuccino",
+        "Cappuccino",
+        35,
+        "nes-item-cappuccino"
+      ],
+      [
+        "Hazelnut Cappuccino",
+        "Cappuccino",
+        45,
+        "nes-item-hazelnut-cappuccino"
+      ],
+      [
+        "Irish Cappuccino",
+        "Cappuccino",
+        45,
+        "nes-item-irish-cappuccino"
+      ],
+      [
+        "Caramel Cappuccino",
+        "Cappuccino",
+        45,
+        "nes-item-caramel-cappuccino"
+      ],
+      [
+        "Vanilla Cappuccino",
+        "Cappuccino",
+        45,
+        "nes-item-vanilla-cappuccino"
+      ],
+      [
+        "Aloo Patty Burger",
+        "Burgers",
+        60,
+        "nes-item-aloo-patty-burger"
+      ],
+      [
+        "Signature Classic Veg Burger",
+        "Burgers",
+        75,
+        "nes-item-signature-classic-veg-burger"
+      ],
+      [
+        "Cheesy Tandoori Paneer Burger",
+        "Burgers",
+        120,
+        "nes-item-cheesy-tandoori-paneer-burger"
+      ],
+      [
+        "Salted Fries",
+        "Munchies",
+        65,
+        "nes-fries"
+      ],
+      [
+        "Masala Fries",
+        "Munchies",
+        75,
+        "nes-item-masala-fries"
+      ],
+      [
+        "Peri Peri Fries",
+        "Munchies",
+        75,
+        "nes-item-peri-peri-fries"
+      ],
+      [
+        "Cheesy Jalapeño",
+        "Munchies",
+        85,
+        "nes-item-cheesy-jalapeno"
+      ],
+      [
+        "Cheese Overload",
+        "Munchies",
+        90,
+        "nes-item-cheese-overload"
+      ],
+      [
+        "Veggie Fingers",
+        "Munchies",
+        75,
+        "nes-fingers"
+      ],
+      [
+        "Chilli Garlic Potato",
+        "Munchies",
+        75,
+        "nes-item-chilli-garlic-potato"
+      ],
+      [
+        "Mini Pizza Samosa",
+        "Munchies",
+        75,
+        "nes-samosa"
+      ],
+      [
+        "Cheese Potato Shots",
+        "Munchies",
+        75,
+        "nes-cheese-shots"
+      ],
+      [
+        "Potato Wedges",
+        "Munchies",
+        75,
+        "nes-item-potato-wedges"
+      ],
+      [
+        "Vada Pav",
+        "Munchies",
+        40,
+        "nes-vada-pav"
+      ],
+      [
+        "Cutlet",
+        "Munchies",
+        40,
+        "nes-cutlet"
+      ],
+      [
+        "Papdi Chat",
+        "Munchies",
+        50,
+        "nes-chaat"
+      ],
+      [
+        "Cheese Garlic Bread",
+        "Cheese Garlic Breads",
+        75,
+        "nes-item-cheese-garlic-bread"
+      ],
+      [
+        "Sweet Corn Chilli Garlic Bread",
+        "Cheese Garlic Breads",
+        85,
+        "nes-item-sweet-corn-chilli-garlic-bread"
+      ],
+      [
+        "Chilly Cheese Garlic Bread",
+        "Cheese Garlic Breads",
+        85,
+        "nes-item-chilly-cheese-garlic-bread"
+      ],
+      [
+        "Onion Chilli Garlic Bread",
+        "Cheese Garlic Breads",
+        80,
+        "nes-item-onion-chilli-garlic-bread"
+      ],
+      [
+        "Only Cheese Sandwich",
+        "Snack Sandwiches",
+        60,
+        "nes-item-only-cheese-sandwich"
+      ],
+      [
+        "Mix Fruit Jam Sandwich",
+        "Snack Sandwiches",
+        45,
+        "nes-item-mix-fruit-jam-sandwich"
+      ],
+      [
+        "Mix Fruit Jam Cheese Sandwich",
+        "Snack Sandwiches",
+        60,
+        "nes-item-mix-fruit-jam-cheese-sandwich"
+      ],
+      [
+        "Nutella Sandwich",
+        "Snack Sandwiches",
+        85,
+        "nes-item-nutella-sandwich"
+      ],
+      [
+        "Cheese Chutney Sandwich",
+        "Snack Sandwiches",
+        65,
+        "nes-item-cheese-chutney-sandwich"
+      ],
+      [
+        "Aloo Cheese Chutney Sandwich",
+        "Snack Sandwiches",
+        70,
+        "nes-item-aloo-cheese-chutney-sandwich"
+      ],
+      [
+        "Vegetable Sandwich",
+        "Exotic Sandwiches",
+        60,
+        "nes-item-vegetable-sandwich"
+      ],
+      [
+        "Veg Cheese Sandwich",
+        "Exotic Sandwiches",
+        70,
+        "nes-item-veg-cheese-sandwich"
+      ],
+      [
+        "Aloo Masala Sandwich",
+        "Exotic Sandwiches",
+        60,
+        "nes-item-aloo-masala-sandwich"
+      ],
+      [
+        "Aloo Masala Cheese Sandwich",
+        "Exotic Sandwiches",
+        70,
+        "nes-item-aloo-masala-cheese-sandwich"
+      ],
+      [
+        "Thousand Island Sandwich",
+        "Cold Sandwiches",
+        50,
+        "nes-item-thousand-island-sandwich"
+      ],
+      [
+        "Veg Mayo Sandwich",
+        "Cold Sandwiches",
+        45,
+        "nes-item-veg-mayo-sandwich"
+      ],
+      [
+        "Mexican Cheese Sandwich",
+        "Cold Sandwiches",
+        90,
+        "nes-item-mexican-cheese-sandwich"
+      ],
+      [
+        "Club Sandwich – Grill",
+        "Cold Sandwiches",
+        110,
+        "nes-item-club-sandwich-grill"
+      ],
+      [
+        "Subway Veg Sandwich",
+        "Cold Sandwiches",
+        120,
+        "nes-item-subway-veg-sandwich"
+      ],
+      [
+        "Subway Paneer Sandwich",
+        "Cold Sandwiches",
+        150,
+        "nes-item-subway-paneer-sandwich"
+      ],
+      [
+        "Subway Cheese Sandwich",
+        "Cold Sandwiches",
+        150,
+        "nes-item-subway-cheese-sandwich"
+      ],
+      [
+        "Tandoori Paneer Cheese Sandwich",
+        "Signature Sandwiches",
+        90,
+        "nes-item-tandoori-paneer-cheese-sandwich"
+      ],
+      [
+        "Schezwan Paneer Cheese Sandwich",
+        "Signature Sandwiches",
+        90,
+        "nes-item-schezwan-paneer-cheese-sandwich"
+      ],
+      [
+        "Cheese Corn Sandwich",
+        "Signature Sandwiches",
+        75,
+        "nes-item-cheese-corn-sandwich"
+      ],
+      [
+        "Mumbai Masala Sandwich",
+        "Signature Sandwiches",
+        85,
+        "nes-item-mumbai-masala-sandwich"
+      ],
+      [
+        "Chocolate Sandwich",
+        "Signature Sandwiches",
+        90,
+        "nes-item-chocolate-sandwich"
+      ],
+      [
+        "Farm Fresh Pizza",
+        "Pizza",
+        120,
+        "nes-item-farm-fresh-pizza"
+      ],
+      [
+        "Cheese Pizza",
+        "Pizza",
+        150,
+        "nes-item-cheese-pizza"
+      ],
+      [
+        "Paneer Pizza",
+        "Pizza",
+        130,
+        "nes-item-paneer-pizza"
+      ],
+      [
+        "Cheese Corn Pizza",
+        "Pizza",
+        120,
+        "nes-item-cheese-corn-pizza"
+      ],
+      [
+        "Alfredo (White Sauce)",
+        "Pasta",
+        130,
+        "nes-white-pasta"
+      ],
+      [
+        "Oregano Cheese (Red Sauce)",
+        "Pasta",
+        130,
+        "nes-item-oregano-cheese-red-sauce"
+      ],
+      [
+        "Masala Penne (Green Sauce)",
+        "Pasta",
+        130,
+        "nes-green-pasta"
+      ],
+      [
+        "Tomato Twist (Red Sauce)",
+        "Pasta",
+        130,
+        "nes-item-tomato-twist-red-sauce"
+      ],
+      [
+        "Rabiata Pasta (Red Sauce)",
+        "Pasta",
+        130,
+        "nes-item-rabiata-pasta-red-sauce"
+      ],
+      [
+        "Chinese Bhel",
+        "Bhel",
+        60,
+        "nes-item-chinese-bhel"
+      ],
+      [
+        "Mumbai Bhel",
+        "Bhel",
+        70,
+        "nes-item-mumbai-bhel"
+      ],
+      [
+        "Special Fried Rice",
+        "Rice",
+        80,
+        "nes-item-special-fried-rice"
+      ],
+      [
+        "Chilli Garlic Fried Rice",
+        "Rice",
+        80,
+        "nes-item-chilli-garlic-fried-rice"
+      ],
+      [
+        "Schezwan Fried Rice",
+        "Rice",
+        100,
+        "nes-spicy-rice"
+      ],
+      [
+        "Manchurian Fried Rice",
+        "Rice",
+        100,
+        "nes-item-manchurian-fried-rice"
+      ],
+      [
+        "Lemon Rice",
+        "Rice",
+        90,
+        "nes-lemon-rice"
+      ],
+      [
+        "Paneer Rice",
+        "Rice",
+        100,
+        "nes-item-paneer-rice"
+      ],
+      [
+        "Original Masala Maggi",
+        "Maggie",
+        45,
+        "nes-item-original-masala-maggi"
+      ],
+      [
+        "Special Masala Maggi",
+        "Maggie",
+        75,
+        "nes-item-special-masala-maggi"
+      ],
+      [
+        "Double Masala Maggi",
+        "Maggie",
+        60,
+        "nes-item-double-masala-maggi"
+      ],
+      [
+        "Atta Masala Maggi",
+        "Maggie",
+        80,
+        "nes-item-atta-masala-maggi"
+      ],
+      [
+        "Garlic Butter Maggi",
+        "Maggie",
+        80,
+        "nes-item-garlic-butter-maggi"
+      ],
+      [
+        "Barbeque Maggi",
+        "Maggie",
+        80,
+        "nes-item-barbeque-maggi"
+      ],
+      [
+        "Patiala Tandoori Maggi",
+        "Maggie",
+        80,
+        "nes-item-patiala-tandoori-maggi"
+      ],
+      [
+        "Chilli Garlic Maggi",
+        "Maggie",
+        80,
+        "nes-item-chilli-garlic-maggi"
+      ],
+      [
+        "Chennai Tadka Maggi",
+        "Maggie",
+        80,
+        "nes-item-chennai-tadka-maggi"
+      ],
+      [
+        "Vegetable Soupy Maggi",
+        "Maggie",
+        80,
+        "nes-soup"
+      ],
+      [
+        "Creamy Chilli Garlic Maggi",
+        "Maggie",
+        80,
+        "nes-item-creamy-chilli-garlic-maggi"
+      ],
+      [
+        "Kolhapuri Maggi",
+        "Maggie",
+        80,
+        "nes-item-kolhapuri-maggi"
+      ],
+      [
+        "Tomato Chatpata Maggi",
+        "Maggie",
+        50,
+        "nes-item-tomato-chatpata-maggi"
+      ],
+      [
+        "Chilli Maggi",
+        "Maggie",
+        50,
+        "nes-item-chilli-maggi"
+      ],
+      [
+        "Grand Moms Maggi",
+        "Maggie",
+        80,
+        "nes-item-grand-moms-maggi"
+      ],
+      [
+        "Peri-Peri Maggi",
+        "Maggie",
+        60,
+        "nes-item-peri-peri-maggi"
+      ],
+      [
+        "Capsicum Maggi",
+        "Maggie",
+        50,
+        "nes-item-capsicum-maggi"
+      ],
+      [
+        "Shillong Schezwan Maggi",
+        "Maggie",
+        80,
+        "nes-item-shillong-schezwan-maggi"
+      ],
+      [
+        "Hostel Wali Maggi",
+        "Maggie",
+        80,
+        "nes-item-hostel-wali-maggi"
+      ],
+      [
+        "Butter Double Masala Maggi",
+        "Maggie",
+        80,
+        "nes-item-butter-double-masala-maggi"
+      ],
+      [
+        "Mumbai Bhel Maggi",
+        "Maggie",
+        80,
+        "nes-item-mumbai-bhel-maggi"
+      ],
+      [
+        "Cheese Chilli Maggi",
+        "Maggie",
+        75,
+        "nes-item-cheese-chilli-maggi"
+      ],
+      [
+        "Paneer Chilli Maggi",
+        "Maggie",
+        85,
+        "nes-item-paneer-chilli-maggi"
+      ],
+      [
+        "Arrabiata Maggi",
+        "Maggie",
+        85,
+        "nes-item-arrabiata-maggi"
+      ],
+      [
+        "Alfredo Maggi",
+        "Maggie",
+        85,
+        "nes-item-alfredo-maggi"
+      ],
+      [
+        "Cheese Butter",
+        "Extras & Add-ons",
+        30,
+        "food-extra-cheese"
+      ],
+      [
+        "Paneer",
+        "Extras & Add-ons",
+        30,
+        "nes-paneer"
+      ],
+      [
+        "Extra Chutney",
+        "Extras & Add-ons",
+        15,
+        "nes-chutney"
+      ],
+      [
+        "Cheese Dip",
+        "Extras & Add-ons",
+        20,
+        "nes-cheese-dip"
+      ],
+      [
+        "Extra Cup (₹5 option)",
+        "Extras & Add-ons",
+        5,
+        "nes-cup"
+      ],
+      [
+        "Extra Cup (₹10 option)",
+        "Extras & Add-ons",
+        10,
+        "nes-item-extra-cup-10-option"
+      ],
+      [
+        "Dry Masala",
+        "Extras & Add-ons",
+        10,
+        "nes-spices"
+      ],
+      [
+        "Extra Vegetables",
+        "Extras & Add-ons",
+        15,
+        "nes-vegetables"
+      ],
+      [
+        "Carry Bag Paper",
+        "Extras & Add-ons",
+        5,
+        "nes-paper-bag"
+      ],
+      [
+        "Parcel Charge",
+        "Extras & Add-ons",
+        15,
+        "food-parcel"
+      ]
+    ],
+    "menuNote": "Extra cups are available at ₹5 or ₹10.",
+    "boardMenu": true,
+    "categoryOrder": [
+      "Maggie",
+      "Burgers",
+      "Munchies",
+      "Pizza",
+      "Cheese Garlic Breads",
+      "Snack Sandwiches",
+      "Exotic Sandwiches",
+      "Cold Sandwiches",
+      "Signature Sandwiches",
+      "Pasta",
+      "Bhel",
+      "Rice",
+      "Nestea Ice Tea Coolers",
+      "Signature Coffee & Tea",
+      "Blended Cold Beverages",
+      "Exotic Brewed",
+      "Cappuccino",
+      "Extras & Add-ons"
+    ],
+    "packagingFee": 10
+  },
+  {
+    "name": "B1 Café",
+    "key": "b1",
+    "description": "Parathas, sabji, rice, Maggi & snacks",
+    "comingSoon": false,
+    "items": [
+      [
+        "Fulka",
+        "Paratha",
+        10,
+        "b1-dish-0"
+      ],
+      [
+        "Plain Paratha",
+        "Paratha",
+        20,
+        "b1-dish-1"
+      ],
+      [
+        "Aloo Paratha",
+        "Paratha",
+        30,
+        "b1-dish-2"
+      ],
+      [
+        "Paneer Paratha",
+        "Paratha",
+        50,
+        "b1-dish-3"
+      ],
+      [
+        "Egg Paratha",
+        "Paratha",
+        40,
+        "b1-dish-4"
+      ],
+      [
+        "Chicken Paratha",
+        "Paratha",
+        50,
+        "b1-dish-5"
+      ],
+      [
+        "Onion Paratha",
+        "Paratha",
+        30,
+        "b1-dish-6"
+      ],
+      [
+        "Gobhi Paratha (Seasonal)",
+        "Paratha",
+        30,
+        "b1-dish-7"
+      ],
+      [
+        "Methi Paratha (Seasonal)",
+        "Paratha",
+        30,
+        "b1-dish-8"
+      ],
+      [
+        "Matar Paneer",
+        "Sabji",
+        100,
+        "b1-dish-9"
+      ],
+      [
+        "Veg. Sabji",
+        "Sabji",
+        30,
+        "b1-dish-10"
+      ],
+      [
+        "Dal Fry",
+        "Sabji",
+        20,
+        "b1-dish-11"
+      ],
+      [
+        "Egg Curry",
+        "Sabji",
+        50,
+        "b1-dish-12"
+      ],
+      [
+        "Chicken Gravy",
+        "Sabji",
+        100,
+        "b1-dish-13"
+      ],
+      [
+        "Egg Bhurji",
+        "Sabji",
+        50,
+        "b1-dish-14"
+      ],
+      [
+        "Paneer Bhurji",
+        "Sabji",
+        100,
+        "b1-dish-15"
+      ],
+      [
+        "Plain Rice",
+        "Rice",
+        40,
+        "b1-dish-16"
+      ],
+      [
+        "Veg. Fried Rice",
+        "Rice",
+        60,
+        "b1-dish-17"
+      ],
+      [
+        "Chicken Fried Rice",
+        "Rice",
+        100,
+        "b1-dish-18"
+      ],
+      [
+        "Egg Fried Rice",
+        "Rice",
+        80,
+        "b1-dish-19"
+      ],
+      [
+        "Paneer Fried Rice",
+        "Rice",
+        120,
+        "b1-dish-20"
+      ],
+      [
+        "Pulao",
+        "Rice",
+        60,
+        "b1-dish-21"
+      ],
+      [
+        "Plain Maggi",
+        "Maggi",
+        40,
+        "b1-dish-22"
+      ],
+      [
+        "Veg. Maggi",
+        "Maggi",
+        50,
+        "b1-dish-23"
+      ],
+      [
+        "Egg Maggi",
+        "Maggi",
+        80,
+        "b1-dish-24"
+      ],
+      [
+        "Chicken Maggi",
+        "Maggi",
+        100,
+        "b1-dish-25"
+      ],
+      [
+        "Cheese Maggi",
+        "Maggi",
+        60,
+        "b1-dish-26"
+      ],
+      [
+        "Aloo Sandwich",
+        "Sandwich",
+        40,
+        "b1-dish-27"
+      ],
+      [
+        "Veg. Sandwich",
+        "Sandwich",
+        40,
+        "b1-dish-28"
+      ],
+      [
+        "Egg Sandwich",
+        "Sandwich",
+        50,
+        "b1-dish-29"
+      ],
+      [
+        "Chicken Sandwich",
+        "Sandwich",
+        100,
+        "b1-dish-30"
+      ],
+      [
+        "Chocolate Sandwich",
+        "Sandwich",
+        null,
+        "b1-dish-31",
+        "Price unlisted"
+      ],
+      [
+        "Samosa",
+        "Snacks",
+        15,
+        "b1-dish-32"
+      ],
+      [
+        "Kachori",
+        "Snacks",
+        15,
+        "b1-dish-33"
+      ],
+      [
+        "Bread Pakoda",
+        "Snacks",
+        null,
+        "b1-dish-34",
+        "₹20–25"
+      ],
+      [
+        "Sabudana Vada",
+        "Snacks",
+        30,
+        "b1-dish-35"
+      ],
+      [
+        "Onion Pakoda",
+        "Snacks",
+        30,
+        "b1-dish-36"
+      ],
+      [
+        "Moong Vada",
+        "Snacks",
+        null,
+        "b1-dish-37",
+        "Price unlisted"
+      ],
+      [
+        "Poha",
+        "Snacks",
+        40,
+        "b1-dish-38"
+      ],
+      [
+        "Egg Roll",
+        "Snacks",
+        50,
+        "b1-dish-39"
+      ],
+      [
+        "Paneer Roll",
+        "Snacks",
+        100,
+        "b1-dish-40"
+      ],
+      [
+        "Veg. Roll",
+        "Snacks",
+        40,
+        "b1-dish-41"
+      ],
+      [
+        "Chicken Roll",
+        "Snacks",
+        100,
+        "b1-dish-42"
+      ],
+      [
+        "Chai",
+        "Snacks",
+        10,
+        "b1-dish-43"
+      ],
+      [
+        "Coffee",
+        "Snacks",
+        20,
+        "b1-dish-44"
+      ]
+    ],
+    "boardMenu": true,
+    "packagingFee": 0
+  },
+  {
+    "name": "Cafe Bae",
+    "key": "bae",
+    "description": "A new spot for your next café break",
+    "comingSoon": true,
+    "items": []
+  },
+  {
+    "name": "Pizza Box",
+    "key": "pizza",
+    "description": "Pizzas, wraps, sandwiches, shakes & more",
+    "comingSoon": false,
+    "items": [
+      [
+        "Capsicum Pizza",
+        "Pizza",
+        50,
+        "food-capsicum-pizza"
+      ],
+      [
+        "Onion Pizza",
+        "Pizza",
+        70,
+        "food-onion-pizza"
+      ],
+      [
+        "Margherita Pizza",
+        "Pizza",
+        80,
+        "food-margherita-pizza"
+      ],
+      [
+        "Cheese Corn Pizza",
+        "Pizza",
+        90,
+        "food-cheese-corn-pizza"
+      ],
+      [
+        "Cheese Burst Pizza",
+        "Pizza",
+        100,
+        "food-cheese-burst-pizza"
+      ],
+      [
+        "Veg Loaded Pizza",
+        "Pizza",
+        100,
+        "food-veg-loaded-pizza"
+      ],
+      [
+        "Paneer Pizza",
+        "Pizza",
+        110,
+        "food-paneer-pizza"
+      ],
+      [
+        "Mushroom Pizza",
+        "Pizza",
+        110,
+        "food-mushroom-pizza"
+      ],
+      [
+        "Jalapeño & Paprika Pizza",
+        "Pizza",
+        120,
+        "food-jalapeno-paprika-pizza"
+      ],
+      [
+        "Peppy Paneer Pizza",
+        "Pizza",
+        120,
+        "food-peppy-paneer-pizza"
+      ],
+      [
+        "Mexican Pizza",
+        "Pizza",
+        130,
+        "food-mexican-pizza"
+      ],
+      [
+        "Farmhouse Pizza",
+        "Pizza",
+        130,
+        "food-farmhouse-pizza"
+      ],
+      [
+        "Tandoori Pizza",
+        "Pizza",
+        130,
+        "food-tandoori-pizza"
+      ],
+      [
+        "Paneer Makhani Pizza",
+        "Pizza",
+        130,
+        "food-paneer-makhani-pizza"
+      ],
+      [
+        "Peri-Peri Paneer Pizza",
+        "Pizza",
+        130,
+        "food-peri-peri-paneer-pizza"
+      ],
+      [
+        "Tandoori Paneer & Paprika Pizza",
+        "Pizza",
+        140,
+        "food-tandoori-paneer-paprika-pizza"
+      ],
+      [
+        "Royal Spice Paneer Pizza",
+        "Pizza",
+        140,
+        "food-royal-spice-paneer-pizza"
+      ],
+      [
+        "Veg Paradise Pizza",
+        "Pizza",
+        140,
+        "food-veg-paradise-pizza"
+      ],
+      [
+        "Veg Extravaganza Pizza",
+        "Pizza",
+        140,
+        "food-veg-extravaganza-pizza"
+      ],
+      [
+        "7 Toppings Pizza",
+        "Pizza",
+        150,
+        "food-7-toppings-pizza"
+      ],
+      [
+        "Grilled Veggie Wrap",
+        "Wrap",
+        60,
+        "food-grilled-veggie-wrap"
+      ],
+      [
+        "Masala Potato Wrap",
+        "Wrap",
+        60,
+        "food-masala-potato-wrap"
+      ],
+      [
+        "Schezwan Chilli Wrap",
+        "Wrap",
+        70,
+        "food-schezwan-chilli-wrap"
+      ],
+      [
+        "Paneer Wrap",
+        "Wrap",
+        80,
+        "food-paneer-wrap"
+      ],
+      [
+        "Paneer Tikka Wrap",
+        "Wrap",
+        90,
+        "food-paneer-tikka-wrap"
+      ],
+      [
+        "Soya Chaap Wrap",
+        "Wrap",
+        90,
+        "food-soya-chaap-wrap"
+      ],
+      [
+        "Malai Chaap Wrap",
+        "Wrap",
+        90,
+        "food-malai-chaap-wrap"
+      ],
+      [
+        "Paneer Kurkure Wrap",
+        "Wrap",
+        100,
+        "food-paneer-kurkure-wrap"
+      ],
+      [
+        "Garlic Toast",
+        "Light Food",
+        50,
+        "food-garlic-toast"
+      ],
+      [
+        "Cheese Paneer Toast",
+        "Light Food",
+        60,
+        "food-cheese-paneer-toast"
+      ],
+      [
+        "Veg Mini Pizza",
+        "Light Food",
+        60,
+        "food-veg-mini-pizza"
+      ],
+      [
+        "Paneer Mini Pizza",
+        "Light Food",
+        70,
+        "food-paneer-mini-pizza"
+      ],
+      [
+        "Egg Half Fry (Pouch)",
+        "Egg Items",
+        20,
+        "food-egg-half-fry-pouch"
+      ],
+      [
+        "Omelette",
+        "Egg Items",
+        40,
+        "food-omelette"
+      ],
+      [
+        "Bread Omelette",
+        "Egg Items",
+        50,
+        "food-bread-omelette"
+      ],
+      [
+        "Egg Roll",
+        "Egg Items",
+        60,
+        "food-egg-roll"
+      ],
+      [
+        "Veg Sandwich",
+        "Sandwich",
+        40,
+        "food-veg-sandwich"
+      ],
+      [
+        "Veg Cheese Sandwich",
+        "Sandwich",
+        50,
+        "food-veg-cheese-sandwich"
+      ],
+      [
+        "Potato Masala Sandwich",
+        "Sandwich",
+        50,
+        "food-potato-masala-sandwich"
+      ],
+      [
+        "Cheese Potato Sandwich",
+        "Sandwich",
+        60,
+        "food-cheese-potato-sandwich"
+      ],
+      [
+        "Mexican Sandwich",
+        "Sandwich",
+        60,
+        "food-mexican-sandwich"
+      ],
+      [
+        "Schezwan Sandwich",
+        "Sandwich",
+        60,
+        "food-schezwan-sandwich"
+      ],
+      [
+        "Chilli Garlic Sandwich",
+        "Sandwich",
+        60,
+        "food-chilli-garlic-sandwich"
+      ],
+      [
+        "Cheese Burst Sandwich",
+        "Sandwich",
+        70,
+        "food-cheese-burst-sandwich"
+      ],
+      [
+        "Cheese Corn Sandwich",
+        "Sandwich",
+        70,
+        "food-cheese-corn-sandwich"
+      ],
+      [
+        "Cheese Garlic Sandwich",
+        "Sandwich",
+        70,
+        "food-cheese-garlic-sandwich"
+      ],
+      [
+        "Mushroom Cheese Sandwich",
+        "Sandwich",
+        80,
+        "food-mushroom-cheese-sandwich"
+      ],
+      [
+        "Special Paneer Sandwich",
+        "Sandwich",
+        80,
+        "food-special-paneer-sandwich"
+      ],
+      [
+        "Tandoori Paneer Sandwich",
+        "Sandwich",
+        80,
+        "food-tandoori-paneer-sandwich"
+      ],
+      [
+        "Paneer Makhani Sandwich",
+        "Sandwich",
+        80,
+        "food-paneer-makhani-sandwich"
+      ],
+      [
+        "Peri-Peri Paneer Sandwich",
+        "Sandwich",
+        80,
+        "food-peri-peri-paneer-sandwich"
+      ],
+      [
+        "Cheese Double Layer Sandwich",
+        "Sandwich",
+        90,
+        "food-cheese-double-layer-sandwich"
+      ],
+      [
+        "Club Sandwich",
+        "Sandwich",
+        90,
+        "food-club-sandwich"
+      ],
+      [
+        "Cold Coffee",
+        "Milkshakes",
+        50,
+        "food-cold-coffee"
+      ],
+      [
+        "Mocha Coffee",
+        "Milkshakes",
+        60,
+        "food-mocha-coffee"
+      ],
+      [
+        "Guava Shake",
+        "Milkshakes",
+        60,
+        "food-guava-shake"
+      ],
+      [
+        "Mango Shake",
+        "Milkshakes",
+        70,
+        "food-mango-shake"
+      ],
+      [
+        "Banana Shake",
+        "Milkshakes",
+        70,
+        "food-banana-shake"
+      ],
+      [
+        "Butterscotch Shake",
+        "Milkshakes",
+        70,
+        "food-butterscotch-shake"
+      ],
+      [
+        "Strawberry Shake",
+        "Milkshakes",
+        70,
+        "food-strawberry-shake"
+      ],
+      [
+        "Blueberry Shake",
+        "Milkshakes",
+        70,
+        "food-blueberry-shake"
+      ],
+      [
+        "Pineapple Shake",
+        "Milkshakes",
+        70,
+        "food-pineapple-shake"
+      ],
+      [
+        "Chocolate Shake",
+        "Milkshakes",
+        70,
+        "food-chocolate-shake"
+      ],
+      [
+        "Kit-Kat Shake",
+        "Milkshakes",
+        80,
+        "food-kit-kat-shake"
+      ],
+      [
+        "Oreo Shake",
+        "Milkshakes",
+        80,
+        "food-oreo-shake"
+      ],
+      [
+        "Brownie Shake",
+        "Milkshakes",
+        90,
+        "food-brownie-shake"
+      ],
+      [
+        "Tea",
+        "Hot Beverages",
+        10,
+        "food-tea"
+      ],
+      [
+        "Coffee",
+        "Hot Beverages",
+        15,
+        "food-coffee"
+      ],
+      [
+        "Kulhad Chai",
+        "Hot Beverages",
+        20,
+        "food-kulhad-chai"
+      ],
+      [
+        "Hot Chocolate",
+        "Hot Beverages",
+        30,
+        "food-hot-chocolate"
+      ],
+      [
+        "Cold Coffee + Cheese Burst Sandwich",
+        "Combos",
+        110,
+        "food-cold-coffee-cheese-burst-sandwich"
+      ],
+      [
+        "Blueberry Shake + Tandoori Paneer Sandwich",
+        "Combos",
+        140,
+        "food-blueberry-shake-tandoori-paneer-sandwich"
+      ],
+      [
+        "Oreo Shake + Veg Paradise Pizza",
+        "Combos",
+        210,
+        "food-oreo-shake-veg-paradise-pizza"
+      ],
+      [
+        "Extra Cheese",
+        "Extras",
+        10,
+        "food-extra-cheese"
+      ],
+      [
+        "Parcel",
+        "Extras",
+        10,
+        "food-parcel"
+      ]
+    ],
+    "boardMenu": true,
+    "packagingFee": 10,
+    "deliveryFee": 10
+  }
+]
