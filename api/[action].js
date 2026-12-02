@@ -27,8 +27,8 @@ const store={
    return {value,async save(next){
      const payload=JSON.stringify(next);
      const changed=row
-       ? await db('campus_state?id=eq.1&version=eq.'+row.version,'PATCH',{version:row.version+1,payload},'return=representation')
-       : await db('campus_state?on_conflict=id','POST',{id:1,version:1,payload},'resolution=ignore-duplicates,return=representation');
+       ? await db('campus_state?select=id&id=eq.1&version=eq.'+row.version,'PATCH',{version:row.version+1,payload},'return=representation')
+       : await db('campus_state?select=id&on_conflict=id','POST',{id:1,version:1,payload},'resolution=ignore-duplicates,return=representation');
      if(!changed?.length)throw Object.assign(new Error('Another order changed. Please try again.'),{status:409});
    }};
  }

@@ -230,7 +230,7 @@ return async function route(req,res) {
     if(!stages.includes(order.status)||(!(next&&body.status===next)&&!(order.status==='Placed'&&body.status==='Declined'))) return fail('This order has already changed.',409);
     const updated={...order,status:body.status,history:[...order.history,event(body.status)]};
     await save({...state,orders:state.orders.map(row=>row.id===order.id?updated:row)});
-    return reply({ok:true});
+    return reply({ok:true,order:updated});
   }
   if(path==='/api/menu'){
     const name=String(body.name??'').trim();
