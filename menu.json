@@ -124,7 +124,8 @@
         "food-rose-milk"
       ]
     ],
-    "packagingFee": 5
+    "packagingFee": 5,
+    "coverPhoto": "amul-cover"
   },
   {
     "name": "Nescafé",
@@ -971,7 +972,8 @@
       "Cappuccino",
       "Extras & Add-ons"
     ],
-    "packagingFee": 10
+    "packagingFee": 10,
+    "coverPhoto": "nescafe-storefront"
   },
   {
     "name": "B1 Café",
@@ -1257,11 +1259,344 @@
     "packagingFee": 0
   },
   {
-    "name": "Cafe Bae",
+    "name": "Café Bae",
     "key": "bae",
-    "description": "A new spot for your next café break",
-    "comingSoon": true,
-    "items": []
+    "description": "Burgers, rolls, sandwiches, Maggi & more",
+    "comingSoon": false,
+    "items": [
+      [
+        "Aloo Tikki Burger",
+        "Burgers",
+        79,
+        "nes-item-aloo-patty-burger"
+      ],
+      [
+        "Veg Burger",
+        "Burgers",
+        89,
+        "nes-item-signature-classic-veg-burger"
+      ],
+      [
+        "Crispy Veg Burger",
+        "Burgers",
+        99,
+        "nes-burger"
+      ],
+      [
+        "Veg Cheese Burger",
+        "Burgers",
+        99,
+        "nes-item-signature-classic-veg-burger"
+      ],
+      [
+        "Veg Makhni Burger",
+        "Burgers",
+        99,
+        "nes-burger"
+      ],
+      [
+        "Paneer Burger",
+        "Burgers",
+        119,
+        "nes-item-cheesy-tandoori-paneer-burger"
+      ],
+      [
+        "Cheese Roll",
+        "Rolls",
+        99,
+        "food-grilled-veggie-wrap"
+      ],
+      [
+        "Egg Roll",
+        "Rolls",
+        99,
+        "food-egg-roll"
+      ],
+      [
+        "Veg Fried Roll",
+        "Rolls",
+        109,
+        "b1-dish-41"
+      ],
+      [
+        "Paneer Roll",
+        "Rolls",
+        109,
+        "b1-dish-40"
+      ],
+      [
+        "Paneer Cheese Roll",
+        "Rolls",
+        129,
+        "food-paneer-wrap"
+      ],
+      [
+        "Cheese Chutney Sandwich",
+        "Sandwich",
+        69,
+        "nes-item-cheese-chutney-sandwich"
+      ],
+      [
+        "Chocolate Sandwich",
+        "Sandwich",
+        89,
+        "b1-dish-31"
+      ],
+      [
+        "Veg Cheese Sandwich",
+        "Sandwich",
+        99,
+        "food-veg-cheese-sandwich"
+      ],
+      [
+        "Cheese Corn Sandwich",
+        "Sandwich",
+        109,
+        "food-cheese-corn-sandwich"
+      ],
+      [
+        "Mexican Sandwich",
+        "Sandwich",
+        109,
+        "food-mexican-sandwich"
+      ],
+      [
+        "Mumbai Masala Sandwich",
+        "Sandwich",
+        109,
+        "nes-item-mumbai-masala-sandwich"
+      ],
+      [
+        "Egg Sandwich",
+        "Sandwich",
+        119,
+        "b1-dish-29"
+      ],
+      [
+        "Paneer Sandwich",
+        "Sandwich",
+        129,
+        "food-special-paneer-sandwich"
+      ],
+      [
+        "Plain Omelette",
+        "Eggs",
+        59,
+        "food-omelette"
+      ],
+      [
+        "Egg Pouch",
+        "Eggs",
+        59,
+        "food-egg-half-fry-pouch"
+      ],
+      [
+        "Egg Bhurji",
+        "Eggs",
+        79,
+        "b1-dish-14"
+      ],
+      [
+        "Cheese Omelette",
+        "Eggs",
+        99,
+        "food-omelette"
+      ],
+      [
+        "Bread Omelette",
+        "Eggs",
+        109,
+        "food-bread-omelette"
+      ],
+      [
+        "Open Cheese Toast",
+        "Toast",
+        89,
+        "food-cheese-toast"
+      ],
+      [
+        "Garlic Cheese Toast",
+        "Toast",
+        99,
+        "nes-item-cheese-garlic-bread"
+      ],
+      [
+        "Cheese Chilly Toast",
+        "Toast",
+        109,
+        "nes-item-chilly-cheese-garlic-bread"
+      ],
+      [
+        "Cheese Chilly Garlic Toast",
+        "Toast",
+        119,
+        "nes-item-sweet-corn-chilli-garlic-bread"
+      ],
+      [
+        "Classic Salted Fries",
+        "Fries & Corn",
+        89,
+        "nes-fries"
+      ],
+      [
+        "Peri Peri Fries",
+        "Fries & Corn",
+        109,
+        "nes-item-peri-peri-fries"
+      ],
+      [
+        "Cheesy Fries",
+        "Fries & Corn",
+        119,
+        "nes-fries"
+      ],
+      [
+        "Salted Corn",
+        "Fries & Corn",
+        59,
+        "bae-sweetcorn"
+      ],
+      [
+        "Masala Magic Corn",
+        "Fries & Corn",
+        69,
+        "bae-sweetcorn"
+      ],
+      [
+        "Chat Masala Corn",
+        "Fries & Corn",
+        69,
+        "bae-sweetcorn"
+      ],
+      [
+        "Crispy Corn",
+        "Fries & Corn",
+        149,
+        "bae-sweetcorn"
+      ],
+      [
+        "Veg Fried Rice",
+        "Rice (with Gravy)",
+        99,
+        "b1-dish-17"
+      ],
+      [
+        "Peri Peri Fried Rice",
+        "Rice (with Gravy)",
+        109,
+        "nes-item-chilli-garlic-fried-rice"
+      ],
+      [
+        "Schezwan Fried Rice",
+        "Rice (with Gravy)",
+        119,
+        "nes-spicy-rice"
+      ],
+      [
+        "Wok Fried Rice",
+        "Rice (with Gravy)",
+        119,
+        "nes-item-special-fried-rice"
+      ],
+      [
+        "Egg Fried Rice",
+        "Rice (with Gravy)",
+        119,
+        "b1-dish-19"
+      ],
+      [
+        "Original Masal Maggi",
+        "Maggi",
+        59,
+        "nes-item-original-masala-maggi"
+      ],
+      [
+        "Butter Garlic Maggi",
+        "Maggi",
+        79,
+        "nes-item-garlic-butter-maggi"
+      ],
+      [
+        "Egg Maggi",
+        "Maggi",
+        99,
+        "b1-dish-24"
+      ],
+      [
+        "Oregano Cheese Maggi",
+        "Maggi",
+        89,
+        "b1-dish-26"
+      ],
+      [
+        "Peri Peri Maggi",
+        "Maggi",
+        99,
+        "nes-item-peri-peri-maggi"
+      ],
+      [
+        "Chilly Garlic Maggi",
+        "Maggi",
+        99,
+        "nes-item-chilli-garlic-maggi"
+      ],
+      [
+        "Schezwan Maggi",
+        "Maggi",
+        99,
+        "nes-item-shillong-schezwan-maggi"
+      ],
+      [
+        "Patiyala Maggi",
+        "Maggi",
+        99,
+        "nes-item-patiala-tandoori-maggi"
+      ],
+      [
+        "Red Sauce Pasta",
+        "Pasta",
+        149,
+        "nes-item-tomato-twist-red-sauce"
+      ],
+      [
+        "White Sauce Pasta",
+        "Pasta",
+        149,
+        "nes-white-pasta"
+      ],
+      [
+        "Pink Sauce Pasta",
+        "Pasta",
+        159,
+        "nes-red-pasta"
+      ],
+      [
+        "Mac N Cheese",
+        "Pasta",
+        180,
+        "nes-white-pasta"
+      ],
+      [
+        "Masal Regular Tea",
+        "Chai & Coffee (Instant)",
+        20,
+        "b1-dish-43"
+      ],
+      [
+        "Kulhad Regular Tea",
+        "Chai & Coffee (Instant)",
+        25,
+        "food-kulhad-chai"
+      ],
+      [
+        "Hot Coffee",
+        "Chai & Coffee (Instant)",
+        25,
+        "nes-item-hot-coffee"
+      ]
+    ],
+    "boardMenu": true,
+    "coverPhoto": "bae-cover"
   },
   {
     "name": "Pizza Box",
@@ -1722,6 +2057,7 @@
     ],
     "boardMenu": true,
     "packagingFee": 10,
-    "deliveryFee": 10
+    "deliveryFee": 10,
+    "coverPhoto": "pizza-storefront"
   }
 ]

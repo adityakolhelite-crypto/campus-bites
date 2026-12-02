@@ -23,7 +23,7 @@ const sessions={
 const store={
  async load(){
    const [row]=await db('campus_state?id=eq.1&select=version,payload');
-   const value=row?JSON.parse(row.payload):{catalogVersion:5,menu:seed.flatMap(seedOutlet),orders:[]};
+   const value=row?JSON.parse(row.payload):{catalogVersion:6,menu:seed.flatMap(seedOutlet),orders:[]};
    return {value,async save(next){
      const payload=JSON.stringify(next);
      const changed=row
@@ -39,7 +39,7 @@ function send(res,status,data){
 export default async function handler(req,res){
  try{
   if(!process.env.SUPABASE_URL||!process.env.SUPABASE_SECRET_KEY||!process.env.DEMO_PASSWORD)return send(res,503,{error:'Configure the database and demo password in Vercel.'});
-  const route=createApp({seed,send,sessions,store,password:process.env.DEMO_PASSWORD,randomUUID});
+  const route=createApp({geminiKey:process.env.GEMINI_API_KEY,geminiModel:process.env.GEMINI_MODEL,seed,send,sessions,store,password:process.env.DEMO_PASSWORD,randomUUID});
   const input={url:req.url,method:req.method,headers:req.headers,async *[Symbol.asyncIterator](){
     if(req.body!==undefined){yield typeof req.body==='string'||Buffer.isBuffer(req.body)?req.body:JSON.stringify(req.body);}
     else{for await(const chunk of req)yield chunk;}

@@ -1,13 +1,10 @@
-Campus Bites | Vercel classroom deployment
+Campus Bites — update an existing Vercel project
 
-1. Create a free Supabase project. Open SQL Editor > New query. Paste setup.sql and click Run.
-2. In Supabase, copy your Project URL and a server-side secret key (sb_secret_...). Keep the key private.
-3. In a personal private GitHub repository, put the contents of this folder at the repository root. GitHub Desktop can commit and push all the images in one go. Exclude .env files.
-4. On Vercel Hobby, choose Add New > Project, import that repository, and choose Other for Framework Preset. The included vercel.json sets the build command and output directory.
-5. Under Environment Variables for Production add SUPABASE_URL, SUPABASE_SECRET_KEY and DEMO_PASSWORD. Choose a new classroom password and give it to your group privately.
-6. Deploy. Sign in as student in one tab and pizza in another. Place a pickup order, advance its status and check both tabs. Test images, a sold-out toggle, contact info, totals and shop notifications. Keep the shopkeeper dashboard open for alerts.
-7. If you change variables after deploying, redeploy for them to take effect.
+1. In Vercel, open campus-bites > Settings > Environment Variables. Add GEMINI_API_KEY as a Production secret. For GEMINI_MODEL enter a text model ID that supports generateContent and is enabled for your key in Google AI Studio, for example gemini-2.5-flash if available. Omit the models/ prefix. The default is gemini-2.5-flash.
+2. Keep your existing SUPABASE_URL, SUPABASE_SECRET_KEY and DEMO_PASSWORD. The upgraded menu and AI summary cache use the existing tables. Existing deployments can skip setup.sql.
+3. Extract the ZIP. In GitHub Desktop select campus-bites and choose Repository > Show in Explorer. Copy the contents of the extracted project folder alongside your existing vercel.json, merging folders and replacing matching files. The repository root should contain api, images, package.json and vercel.json.
+4. Commit to main and Push origin. In Vercel open Deployments and wait for Ready. Settings saved after a deployment require a redeploy.
+5. Sign in as a shopkeeper (pizza, bae, nescafe, b1 or amul). Choose Café Insights, pick a date with orders or All dates, and click Summarise this shift. New orders can be placed with the student login. Use fictional classroom contact details. The button sends aggregate counts and timing metrics to Gemini.
+6. If Gemini reports quota or model access errors, check your key's project, usage limits and available models in Google AI Studio. Update the secret or model on Vercel and redeploy. Keep credentials exclusively in Vercel secrets.
 
-Account names: student, pizza, nescafe, b1, amul.
-Data: A new database starts with the menu and no orders. To carry over actual existing data, copy the campus_state row (id,version,payload) from the current database before switching. Sign in again on the new domain. Do not upload order exports to GitHub.
-Access: The Vercel URL serves the login page publicly. It does not inherit the private ChatGPT Site access gate. Use fictional classroom data with the shared demo accounts.
+Fresh installation only: create a Supabase project and execute setup.sql in its SQL Editor. Import the GitHub repository into Vercel using the Other framework preset and add all server variables before deploying. The build and output settings are included in vercel.json.
